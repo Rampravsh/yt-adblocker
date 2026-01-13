@@ -1,0 +1,29 @@
+{
+    "manifest_version": 3,
+    "name": "Study Focus: YouTube Ad Skipper",
+    "version": "1.1",
+    "description": "Automatically skips ads and hides distractions for better study focus.",
+    "permissions": [
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://www.youtube.com/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_start",
+            "all_frames": true
+        }
+    ],
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}
